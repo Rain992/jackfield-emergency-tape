@@ -158,4 +158,6 @@ Settings, tapes and the event log are kept in `%LOCALAPPDATA%\JackfieldEmergency
 
 ## Licence
 
-The player is GPL-3.0, and the Companion module is MIT, like most Companion modules. The fonts are IBM Plex Sans Condensed and JetBrains Mono, under the SIL Open Font Licence (see `web/fonts`).
+Copyright © 2026 Jackfield Emergency Tape contributors. This is free software: you can use, change and share it under version 3 of the GPL. It comes with no warranty. See `LICENSE` for the full terms.
+
+The Companion module is MIT, like most Companion modules. The fonts are IBM Plex Sans Condensed and JetBrains Mono, under the SIL Open Font Licence (see `web/fonts`).
