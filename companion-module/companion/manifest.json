@@ -1,0 +1,18 @@
+{
+  "$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+  "type": "connection",
+  "id": "jackfield-emergency-tape",
+  "name": "Jackfield Emergency Tape",
+  "shortname": "tape",
+  "description": "Controls Jackfield Emergency Tape and shows its state",
+  "version": "0.3.0",
+  "license": "MIT",
+  "repository": "",
+  "bugs": "",
+  "maintainers": [],
+  "legacyIds": ["open-backup-tape"],
+  "manufacturer": "Jackfield Emergency Tape",
+  "products": ["Jackfield Emergency Tape"],
+  "keywords": ["emergency", "backup", "tape", "playout", "radio", "broadcast"],
+  "runtime": { "type": "node22", "api": "nodejs-ipc", "apiVersion": "0.0.0", "entrypoint": "../src/main.js" }
+}

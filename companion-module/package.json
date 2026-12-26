@@ -1,0 +1,11 @@
+{
+  "name": "jackfield-emergency-tape",
+  "version": "0.3.0",
+  "main": "src/main.js",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "package": "companion-module-build" },
+  "dependencies": { "@companion-module/base": "~2.0.0",
+    "ws": "^8.23.0" },
+  "devDependencies": { "@companion-module/tools": "^3.0.0" }
+}
