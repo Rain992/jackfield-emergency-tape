@@ -4,6 +4,8 @@ A free backup tape player for radio stations. When the studio goes quiet, it giv
 
 One PC can look after up to 16 stations, each with its own tapes. The sound goes out over your network as AES67, or through a sound card to a jack or XLR. You run it all from a web browser, in light or dark mode.
 
+![The Player page, with four stations](docs/player.png)
+
 > **This is a beta, and it comes as it is, with no warranty.** Please don't put it straight on air. Test it with your own equipment for at least a full day first, and pull some plugs on purpose to see what happens. If you only have one PC and it stops, your backup stops too: see [Primary and secondary](#primary-and-secondary).
 >
 > **Found a problem?** Please open an issue on this project's GitHub page. Tell us which version you have, what you did and what happened. If it's a security problem, follow [docs/SECURITY.md](docs/SECURITY.md) instead, so that it stays private until it's fixed.
